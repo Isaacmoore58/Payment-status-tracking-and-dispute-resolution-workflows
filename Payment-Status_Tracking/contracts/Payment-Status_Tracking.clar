@@ -152,7 +152,6 @@
     (ok payment-id)
   )
 )
-
 ;; Complete a payment (release funds to payee)
 (define-public (complete-payment (payment-id uint))
   (let 
