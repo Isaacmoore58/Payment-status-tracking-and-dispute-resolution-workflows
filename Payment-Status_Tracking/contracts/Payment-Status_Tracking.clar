@@ -90,7 +90,6 @@
 )
 
 ;; ===== UTILITY FUNCTIONS =====
-
 ;; Get current timestamp equivalent
 (define-private (get-current-time)
   (begin
