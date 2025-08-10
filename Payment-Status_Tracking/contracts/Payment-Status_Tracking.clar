@@ -115,7 +115,6 @@
     current-time
   )
 )
-
 ;; Check if time period has elapsed
 (define-private (is-time-elapsed (start-time uint) (duration uint))
   (>= (- (var-get transaction-counter) start-time) duration)
