@@ -200,7 +200,6 @@
 )
 
 ;; ===== DISPUTE FUNCTIONS =====
-
 ;; Initiate a dispute
 (define-public (initiate-dispute 
   (payment-id uint) 
