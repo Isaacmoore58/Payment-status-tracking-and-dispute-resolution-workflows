@@ -356,7 +356,6 @@
 )
 
 ;; ===== ARBITRATOR MANAGEMENT =====
-
 ;; Add arbitrator
 (define-public (add-arbitrator (arbitrator principal))
   (let 
