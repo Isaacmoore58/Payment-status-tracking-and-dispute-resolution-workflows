@@ -389,7 +389,6 @@
 )
 
 ;; ===== ADMINISTRATIVE FUNCTIONS =====
-
 ;; Update dispute fee
 (define-public (set-dispute-fee (new-fee uint))
   (let 
