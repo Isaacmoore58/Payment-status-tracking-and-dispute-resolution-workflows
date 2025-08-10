@@ -429,7 +429,6 @@
 )
 
 ;; ===== EVIDENCE AND ESCALATION =====
-
 ;; Add evidence to existing dispute
 (define-public (add-evidence (dispute-id uint) (additional-evidence (string-ascii 512)))
   (let 
